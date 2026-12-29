@@ -1,0 +1,57 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-29T20:06:21.811827Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-29T20:06:17.627822Z",
+      "mimetype": "application/json",
+      "name": "lab01_data.json",
+      "path": "lab01_data.json",
+      "size": 50071,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-29T20:06:21.810827Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-29T20:05:53.418795Z",
+      "mimetype": "text/x-python",
+      "name": "lab01.py",
+      "path": "lab01.py",
+      "size": 4353,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-29T20:06:21.810827Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-29T20:06:19.233824Z",
+      "mimetype": null,
+      "name": "lab01.ipynb",
+      "path": "lab01.ipynb",
+      "size": 7314,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-29T20:06:21.811827Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-29T20:06:21.811827Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
