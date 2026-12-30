@@ -2,15 +2,15 @@
   "content": [
     {
       "content": null,
-      "created": "2026-12-29T23:22:33.170454Z",
+      "created": "2026-12-30T02:18:30.111853Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-12-29T23:22:32.426454Z",
+      "last_modified": "2026-12-30T02:18:29.313853Z",
       "mimetype": null,
       "name": "lab02.ipynb",
       "path": "lab02.ipynb",
-      "size": 12418,
+      "size": 12643,
       "type": "notebook",
       "writable": true
     },
@@ -85,11 +85,11 @@
       "writable": true
     }
   ],
-  "created": "2026-12-29T23:31:54.450539Z",
+  "created": "2026-12-30T02:18:30.111853Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-12-29T23:31:54.450539Z",
+  "last_modified": "2026-12-30T02:18:30.111853Z",
   "mimetype": null,
   "name": "",
   "path": "",
